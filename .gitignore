@@ -35,21 +35,17 @@
 *.i*86
 *.x86_64
 *.hex
+*.bin
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# Build directories
+build/
+bin/
+out/
+.cache/
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# IDE & Toolchain files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
